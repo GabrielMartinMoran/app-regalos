@@ -1,2 +1,0 @@
-class ModelValidationException(Exception):
-    pass

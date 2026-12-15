@@ -1,1 +1,56 @@
-python -m gunicorn -w 1 src.app:app
+[project]
+name = "app-regalos"
+version = "0.2.0"
+description = "Gift lists application backed by SQLite."
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "alembic>=1.16.0,<2.0.0",
+    "flask==3.1.2",
+    "flask-compress==1.23",
+    "flask-cors==6.0.2",
+    "gunicorn==23.0.0",
+    "pydantic>=2.11.0,<3.0.0",
+    "pydantic-settings>=2.7.0,<3.0.0",
+    "pyjwt==2.10.1",
+    "sqlalchemy>=2.0.36,<3.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.31.0",
+    "pre-commit>=4.0.0",
+    "pytest>=8.3.0",
+    "pytest-cov>=6.0.0",
+    "ruff>=0.9.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+branch = true
+source = ["src"]
+
+[tool.coverage.report]
+show_missing = true
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+exclude = [".agents", ".venv", "bin", "remain_app_active.py", "web"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.basedpyright]
+include = ["src", "tests", "migrations", "run.py", "password_hasher_cli.py"]
+exclude = [".venv", "web", ".agents"]
+pythonVersion = "3.13"
+typeCheckingMode = "standard"
+venvPath = "."
+venv = ".venv"

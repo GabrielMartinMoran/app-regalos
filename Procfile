@@ -1,1 +1,1 @@
-web: gunicorn -w 1 src.app:app
+web: gunicorn -w 1 src.entrypoints.web:app

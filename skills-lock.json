@@ -1,0 +1,29 @@
+{
+  "skills": {
+    "clean-backend-architecture": {
+      "commit": "9b03885e6847f7c4579a084ec322a25219af531b",
+      "computedHash": "a0ed938d0268ae3c10740b5fcd5ebd08e10d0f15f86a6346a91cb92a392337c8",
+      "installMode": "copy",
+      "skillPath": "skills/clean-backend-architecture/SKILL.md",
+      "source": "GabrielMartinMoran/skills",
+      "sourceType": "github"
+    },
+    "clean-code": {
+      "commit": "9b03885e6847f7c4579a084ec322a25219af531b",
+      "computedHash": "ffc110a51652cf4358526ace315cb35035c67be64c576ad9e67df56b8d55b272",
+      "installMode": "copy",
+      "skillPath": "skills/clean-code/SKILL.md",
+      "source": "GabrielMartinMoran/skills",
+      "sourceType": "github"
+    },
+    "clean-python": {
+      "commit": "9b03885e6847f7c4579a084ec322a25219af531b",
+      "computedHash": "976dd1bc0cbb1b931f34bc7839892953bb401bb99526faa725c1b82551d2c5c8",
+      "installMode": "copy",
+      "skillPath": "skills/clean-python/SKILL.md",
+      "source": "GabrielMartinMoran/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

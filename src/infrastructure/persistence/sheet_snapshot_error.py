@@ -1,0 +1,2 @@
+class SheetSnapshotError(Exception):
+    pass

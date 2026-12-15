@@ -10,11 +10,17 @@ env
 bin
 pyvenv.cfg
 
+.agents
+.coverage
+htmlcov
+.pytest_cache
+.ruff_cache
+data
+tests
+
 __pycache__
 **/__pycache__
 *.py[cod]
-.pytest_cache
-.mypy_cache
 .idea
 .vscode
 *.log
